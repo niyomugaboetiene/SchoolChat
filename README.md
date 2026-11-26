@@ -306,7 +306,7 @@ Potential improvements for future versions include:
 <h3 align="center">NIYOMUGABO Etiene</h3>
 
 <p align="center">
-  UR Student | Software Developer | Technology Enthusiast | AI Developer
+  Software Developer | Technology Enthusiast | AI Developer
 </p>
 
 I am interested in software development, web technologies, and building practical applications that solve real-world problems.
